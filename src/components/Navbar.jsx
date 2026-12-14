@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import './Navbar.css';
-import resumePdf from '../assets/Dhananjaya_Resume.pdf';
+import resumePdf from '../assets/Dhananjaya_Resume1.pdf';
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
